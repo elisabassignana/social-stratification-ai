@@ -1,0 +1,41 @@
+PSM Summary — 
+============================================================
+
+[full sample]
+  High SES (treated): 1706
+  Matched pairs:      1190
+  Balance (max |SMD|): before=0.571, after=0.039
+  Covariates |SMD| > 0.1 after matching: 0
+  Common support (min–max): [0.078, 0.881]
+  Off support: 12 units (0.3%), of which 2 treated (0.1% of treated)
+
+[adopters]
+  High SES (treated): 1472
+  Matched pairs:      951
+  Balance (max |SMD|): before=0.497, after=0.037
+  Covariates |SMD| > 0.1 after matching: 0
+  Common support (min–max): [0.081, 0.916]
+  Off support: 13 units (0.5%), of which 2 treated (0.1% of treated)
+
+Common support is the propensity-score interval where both SES
+groups are represented (min–max rule). It is reported as a
+diagnostic: no unit is dropped on that basis, so the ATTs below
+are unchanged by it.
+
+Outcomes matched within 'adopters' are effects conditional on
+adoption, which SES itself affects — not ATTs on the full sample.
+
+Multiplicity: AI Adoption is the primary outcome, tested on
+its own and reported unadjusted. The 6 adopter outcomes
+form the secondary family; q is the Benjamini-Hochberg
+FDR-adjusted p over that family. * marks q < 0.05.
+
+Outcome                             ATT                 95% CI        p         q      n  sample      
+------------------------------------------------------------------------------------------------------
+Frequency Job                    +0.241       [+0.173, +0.309]    0.000    0.000*    951  adopters    
+Enjoyment                        +0.144       [+0.075, +0.213]    0.000    0.000*    951  adopters    
+Usefulness Job                   +0.144       [+0.080, +0.209]    0.000    0.000*    951  adopters    
+Frequency Personal               +0.096       [+0.046, +0.145]    0.000    0.000*    951  adopters    
+Ease of Use                      +0.083       [+0.017, +0.150]    0.015    0.017*    951  adopters    
+Usefulness Personal              +0.066       [+0.001, +0.131]    0.046    0.046*    951  adopters    
+AI Adoption                      +0.064       [+0.034, +0.094]    0.000  primary*   1190  full sample 

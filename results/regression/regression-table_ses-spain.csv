@@ -1,0 +1,43 @@
+﻿Outcome,Predictor,Ref. mean,β,SE,95% CI,p,q
+"AI Adoption (logit, N = 601)",Education: up to lower secondary,0.81,-0.60,0.45,"[-1.47, 0.28]",0.180,0.360
+,Education: university,0.81,0.71,0.27,"[0.19, 1.23]",0.008,0.047
+,Income: low,0.85,-0.12,0.28,"[-0.67, 0.43]",0.665,0.665
+,Income: high,0.85,0.17,0.33,"[-0.47, 0.82]",0.599,0.665
+,Social class: lower,0.88,-0.55,0.28,"[-1.09, 0.00]",0.048,0.144
+,Social class: upper,0.88,0.80,1.05,"[-1.26, 2.85]",0.448,0.665
+"Freq. Job (ordered logit, N = 514)",Education: up to lower secondary,1.38,-1.42,0.47,"[-2.35, -0.50]",0.003,0.019
+,Education: university,1.38,0.04,0.19,"[-0.32, 0.41]",0.819,0.868
+,Income: low,1.42,-0.25,0.22,"[-0.67, 0.18]",0.252,0.521
+,Income: high,1.42,0.23,0.22,"[-0.20, 0.67]",0.288,0.521
+,Social class: lower,1.46,-0.64,0.23,"[-1.10, -0.18]",0.006,0.036
+,Social class: upper,1.46,0.92,0.57,"[-0.20, 2.04]",0.107,0.351
+"Freq. Personal (ordered logit, N = 514)",Education: up to lower secondary,1.59,-0.71,0.48,"[-1.66, 0.23]",0.138,0.414
+,Education: university,1.59,0.00,0.20,"[-0.38, 0.39]",0.989,0.989
+,Income: low,1.59,-0.10,0.23,"[-0.55, 0.35]",0.653,0.758
+,Income: high,1.59,0.20,0.23,"[-0.25, 0.65]",0.384,0.571
+,Social class: lower,1.62,-0.26,0.25,"[-0.75, 0.22]",0.290,0.521
+,Social class: upper,1.62,1.53,0.76,"[0.04, 3.01]",0.044,0.197
+"Usefulness Job (ordered logit, N = 514)",Education: up to lower secondary,1.66,-1.40,0.46,"[-2.31, -0.49]",0.003,0.019
+,Education: university,1.66,0.20,0.24,"[-0.26, 0.66]",0.396,0.571
+,Income: low,1.67,0.17,0.28,"[-0.38, 0.72]",0.544,0.700
+,Income: high,1.67,-0.15,0.28,"[-0.69, 0.39]",0.594,0.738
+,Social class: lower,1.72,-0.91,0.27,"[-1.44, -0.38]",<0.001,0.011
+,Social class: upper,1.72,0.72,0.76,"[-0.77, 2.22]",0.343,0.571
+"Usefulness Personal (ordered logit, N = 514)",Education: up to lower secondary,1.69,-0.92,0.51,"[-1.92, 0.08]",0.070,0.253
+,Education: university,1.69,0.11,0.24,"[-0.35, 0.58]",0.629,0.754
+,Income: low,1.66,0.26,0.29,"[-0.31, 0.82]",0.368,0.571
+,Income: high,1.66,-0.22,0.27,"[-0.75, 0.31]",0.414,0.574
+,Social class: lower,1.69,-0.42,0.29,"[-0.99, 0.16]",0.157,0.434
+,Social class: upper,1.69,0.89,0.76,"[-0.61, 2.38]",0.244,0.521
+"Enjoyment (ordered logit, N = 514)",Education: up to lower secondary,1.55,-1.01,0.46,"[-1.92, -0.11]",0.029,0.147
+,Education: university,1.55,-0.22,0.20,"[-0.61, 0.18]",0.283,0.521
+,Income: low,1.49,0.06,0.23,"[-0.40, 0.51]",0.803,0.868
+,Income: high,1.49,0.26,0.24,"[-0.21, 0.72]",0.282,0.521
+,Social class: lower,1.57,-0.80,0.24,"[-1.27, -0.33]",<0.001,0.011
+,Social class: upper,1.57,0.71,0.64,"[-0.55, 1.97]",0.271,0.521
+"Ease of Use (ordered logit, N = 514)",Education: up to lower secondary,1.54,-0.40,0.47,"[-1.33, 0.52]",0.393,0.571
+,Education: university,1.54,0.15,0.20,"[-0.25, 0.56]",0.452,0.602
+,Income: low,1.57,-0.03,0.24,"[-0.50, 0.45]",0.914,0.940
+,Income: high,1.57,-0.07,0.24,"[-0.54, 0.40]",0.773,0.868
+,Social class: lower,1.61,-0.86,0.24,"[-1.33, -0.38]",<0.001,0.011
+,Social class: upper,1.61,1.94,1.04,"[-0.09, 3.97]",0.062,0.246

@@ -1,0 +1,29 @@
+sample,model,variable,df,gvif,gvif_corrected,vif_equivalent,n,p
+All respondents,SES only,income,2,1.3184,1.0716,1.1482,3548,6
+All respondents,SES only,SES,2,1.2745,1.0625,1.1289,3548,6
+All respondents,SES only,education,2,1.1294,1.0309,1.0627,3548,6
+All respondents,Adjusted,income,2,1.4832,1.1036,1.2179,3542,35
+All respondents,Adjusted,SES,2,1.4127,1.0902,1.1886,3542,35
+All respondents,Adjusted,education,2,1.3856,1.0849,1.1771,3542,35
+All respondents,Adjusted,age,4,1.8029,1.0765,1.1588,3542,35
+All respondents,Adjusted,DL-index,2,1.2628,1.0601,1.1237,3542,35
+All respondents,Adjusted,PL-2,2,1.2494,1.0572,1.1178,3542,35
+All respondents,Adjusted,PL-1,2,1.2270,1.0525,1.1077,3542,35
+All respondents,Adjusted,gender,1,1.1041,1.0508,1.1041,3542,35
+All respondents,Adjusted,community,2,1.1534,1.0363,1.0740,3542,35
+All respondents,Adjusted,subject,11,2.1467,1.0353,1.0719,3542,35
+All respondents,Adjusted,country,5,1.3115,1.0275,1.0557,3542,35
+Adopters only,SES only,income,2,1.3061,1.0690,1.1429,2770,6
+Adopters only,SES only,SES,2,1.2712,1.0618,1.1275,2770,6
+Adopters only,SES only,education,2,1.1200,1.0287,1.0583,2770,6
+Adopters only,Adjusted,income,2,1.4725,1.1016,1.2135,2766,35
+Adopters only,Adjusted,SES,2,1.4260,1.0928,1.1941,2766,35
+Adopters only,Adjusted,education,2,1.3500,1.0779,1.1619,2766,35
+Adopters only,Adjusted,gender,1,1.1113,1.0542,1.1113,2766,35
+Adopters only,Adjusted,age,4,1.5217,1.0539,1.1107,2766,35
+Adopters only,Adjusted,PL-2,2,1.2062,1.0480,1.0983,2766,35
+Adopters only,Adjusted,PL-1,2,1.2030,1.0473,1.0968,2766,35
+Adopters only,Adjusted,DL-index,2,1.1760,1.0414,1.0844,2766,35
+Adopters only,Adjusted,community,2,1.1376,1.0327,1.0666,2766,35
+Adopters only,Adjusted,subject,11,1.9344,1.0304,1.0618,2766,35
+Adopters only,Adjusted,country,5,1.3310,1.0290,1.0589,2766,35
