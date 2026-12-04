@@ -40,4 +40,4 @@ Python 3.12 with `pandas`, `numpy`, `scipy`, `statsmodels`, `scikit-learn`, `mat
 
 ## License
 
-GNU General Public License v3.0, see `LICENSE`.
+GNU General Public License v3.0, see `LICENSE`. The survey data in `data/` is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0) (see `LICENSE-DATA`).
